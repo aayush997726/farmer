@@ -1,0 +1,23 @@
+.color{
+    background-color: rgb(125, 233, 148);
+}
+.ll{
+    background-color: rgb(125, 233, 148);
+}
+.colorr{
+    background-color: rgb(222, 239, 226);
+}
+.box{
+    background-color: rgb(5, 76, 28);
+    height: 90px;
+    width: 90%;
+    border: ;
+    
+}
+.b1{
+    font-weight: 700;
+    font-size: xx-large;
+    color: white;
+    margin-left: 5%;
+    margin-top: 20px;
+}
